@@ -1,0 +1,18 @@
+{
+  "default": "0.5.0",
+  "versions": [
+    {
+      "id": "0.5.0",
+      "name": "Ringworld 0.5.0",
+      "game_version": "0.5.0",
+      "data_version": 1,
+      "released_at": "2026-12-10",
+      "notes": "Height-field land, the painted look, the HUD and the first creatures",
+      "asset": {
+        "url": "releases/ringworld-0.5.0.zip",
+        "bytes": 8457709,
+        "sha256": "853177ee23838f532c09be2cb41445acadd6632ab5ec416623cc23e870dfcf9a"
+      }
+    }
+  ]
+}
