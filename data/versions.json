@@ -1,5 +1,5 @@
 {
-  "default": "0.6.0",
+  "default": "0.7.0",
   "versions": [
     {
       "id": "0.5.0",
@@ -25,6 +25,19 @@
         "url": "releases/ringworld-0.6.0.zip",
         "bytes": 9626211,
         "sha256": "01480578020fadb7ed1889081ea3542a3cb748c464f4dc183b09686b5693f882"
+      }
+    },
+    {
+      "id": "0.7.0",
+      "name": "Ringworld 0.7.0",
+      "game_version": "0.7.0",
+      "data_version": 2,
+      "released_at": "2026-12-11",
+      "notes": "Ten biomes from data, the animals and the trader, digging and placing, torches and a bed at night, the beacon, one boss with a reward, and the ground fix",
+      "asset": {
+        "url": "releases/ringworld-0.7.0.zip",
+        "bytes": 9669366,
+        "sha256": "72dc5487c8be17df32f4a3df4f0b87fcf35de7695712af07fc1e72aeb909846e"
       }
     }
   ]
