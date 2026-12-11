@@ -11,8 +11,8 @@
       "notes": "The launcher pulls a new build of 0.5.0 on open, and swaps itself for a newer build of the same number",
       "asset": {
         "url": "releases/ringworld-0.5.0.zip",
-        "bytes": 9676931,
-        "sha256": "e8aa9e853cf784eeadb3caf5cc3b89a55f0008fad7b1ee277f553b712e167b02"
+        "bytes": 10415393,
+        "sha256": "7a9d11087b75241bc6755e70760d229fac492b1b5dfbc88217075f04eb7e7437"
       }
     }
   ]
