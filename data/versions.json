@@ -1,5 +1,5 @@
 {
-  "default": "0.5.0",
+  "default": "0.6.0",
   "versions": [
     {
       "id": "0.5.0",
@@ -12,6 +12,19 @@
         "url": "releases/ringworld-0.5.0.zip",
         "bytes": 8457709,
         "sha256": "853177ee23838f532c09be2cb41445acadd6632ab5ec416623cc23e870dfcf9a"
+      }
+    },
+    {
+      "id": "0.6.0",
+      "name": "Ringworld 0.6.0",
+      "game_version": "0.6.0",
+      "data_version": 2,
+      "released_at": "2026-12-11",
+      "notes": "Ten biomes from data, the fixed floor and slopes, the bag, the animals that walk, Prill the trader, and updates in the launcher",
+      "asset": {
+        "url": "releases/ringworld-0.6.0.zip",
+        "bytes": 9626211,
+        "sha256": "01480578020fadb7ed1889081ea3542a3cb748c464f4dc183b09686b5693f882"
       }
     }
   ]
